@@ -12,7 +12,7 @@ Tools Used
 
 Visualizations Created
 1. Sales by Category
-2. Sales by Region
+2. Sales by Region  
 3. Profit by Category
 4. Sales by Customer Segment
 5. Sales by Ship Mode
