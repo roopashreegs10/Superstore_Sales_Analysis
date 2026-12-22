@@ -1,9 +1,9 @@
 Task 2 – Data Visualization and Storytelling
 
-Project Title
+Project Title:
 Superstore Sales Analysis using Power BI
 
-Objective
+Objective:
 To create meaningful visualizations and communicate business insights using sales data.
 
 Tools Used
@@ -32,5 +32,4 @@ Deliverables
 - Visual Report (.pdf)
 
 Conclusion
-
 This project demonstrates how data visualization helps identify sales trends, compare business performance and communicate useful business insights.
